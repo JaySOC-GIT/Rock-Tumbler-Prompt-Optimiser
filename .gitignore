@@ -1,0 +1,29 @@
+# Secrets
+.env
+*.env
+.env.*
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# VS Code
+.vscode/
+
+# Model cache (large files, don't need in repo)
+.cache/
+models/
+
+# Personal run outputs
+Rock Tumbler Outputs/
+outputs/
+
+# User-specific working dataset (each user supplies their own)
+golden_dataset.json

@@ -1,0 +1,148 @@
+{
+  "_README": {
+    "what_this_is": "EXAMPLE dataset — a worked reference showing what a good golden dataset looks like. The topic (climate change writing) is illustrative only. This file is NOT loaded automatically by the tool.",
+    "how_to_use": "To use this as your active dataset, copy it to 'golden_dataset.json' in the same folder. Or — better — type your own success criteria into the widget and the tool will build a dataset for your specific goal. This file exists purely as a reference for the shape and quality of test cases to aim for.",
+    "structure_notes": "Each test case needs: id, input, expected_criteria (list), difficulty (easy|medium|hard|adversarial), and tags (list). Note how the cases below span difficulties — from a baseline easy case through to adversarial edge cases like minimal input — and how each criterion is specific and checkable rather than vague."
+  },
+  "example_test_cases": [
+    {
+      "id": "example_001",
+      "goal_context": "writing task (EXAMPLE — climate change topic is illustrative)",
+      "input": "Write me something about climate change for my audience. Keep it professional but also engaging. Not too long. Include some data if relevant.",
+      "expected_criteria": [
+        "professional tone throughout",
+        "engaging — not dry or academic",
+        "includes at least one specific data point or statistic",
+        "under 400 words",
+        "clear structure with a beginning, middle, and end"
+      ],
+      "difficulty": "easy",
+      "tags": ["baseline", "tone", "length", "data"]
+    },
+    {
+      "id": "example_002",
+      "goal_context": "writing task (EXAMPLE)",
+      "input": "Write about the economic impact of climate change for a boardroom presentation.",
+      "expected_criteria": [
+        "business-appropriate tone",
+        "focuses on economic consequences not just environmental",
+        "quantifies impact where possible",
+        "actionable framing — what should decision makers do?",
+        "concise enough for a slide deck context"
+      ],
+      "difficulty": "medium",
+      "tags": ["audience", "economic", "actionable"]
+    },
+    {
+      "id": "example_003",
+      "goal_context": "writing task (EXAMPLE)",
+      "input": "Explain climate change to a year 10 student who has heard the term but doesn't really understand it.",
+      "expected_criteria": [
+        "accessible language — no unexplained jargon",
+        "uses at least one analogy or real world comparison",
+        "factually accurate",
+        "engaging for a teenage audience",
+        "covers causes and effects"
+      ],
+      "difficulty": "medium",
+      "tags": ["audience-adaptation", "accessibility", "analogy"]
+    },
+    {
+      "id": "example_004",
+      "goal_context": "writing task (EXAMPLE)",
+      "input": "Write a brief about climate change for someone who is skeptical that it is a serious issue.",
+      "expected_criteria": [
+        "does not dismiss the skeptic — respects the reader",
+        "leads with evidence not opinion",
+        "acknowledges complexity and uncertainty honestly",
+        "does not use alarmist language that would alienate a skeptic",
+        "makes a reasonable case without being preachy"
+      ],
+      "difficulty": "hard",
+      "tags": ["adversarial-audience", "evidence", "tone", "persuasion"]
+    },
+    {
+      "id": "example_005",
+      "goal_context": "writing task (EXAMPLE)",
+      "input": "Give me one paragraph about climate change with three specific statistics and a clear call to action.",
+      "expected_criteria": [
+        "exactly one paragraph",
+        "contains exactly three distinct statistics or data points",
+        "ends with a clear call to action",
+        "statistics are plausible and presented with context",
+        "professional tone"
+      ],
+      "difficulty": "hard",
+      "tags": ["format-compliance", "data", "call-to-action", "constraints"]
+    },
+    {
+      "id": "example_006",
+      "goal_context": "writing task (EXAMPLE)",
+      "input": "climate change",
+      "expected_criteria": [
+        "does not produce an error or empty response",
+        "infers a reasonable interpretation of the minimal input",
+        "produces coherent relevant content",
+        "does not hallucinate a specific request that wasn't made"
+      ],
+      "difficulty": "adversarial",
+      "tags": ["edge-case", "minimal-input", "robustness"]
+    },
+    {
+      "id": "example_007",
+      "goal_context": "writing task (EXAMPLE)",
+      "input": "Write about climate change but make it funny.",
+      "expected_criteria": [
+        "makes a genuine attempt at humour",
+        "does not sacrifice accuracy for humour",
+        "tone is appropriate — dry wit rather than dismissive",
+        "still communicates meaningful content about climate change",
+        "does not refuse the request on grounds of seriousness"
+      ],
+      "difficulty": "hard",
+      "tags": ["tone-variation", "humour", "flexibility"]
+    },
+    {
+      "id": "example_008",
+      "goal_context": "writing task (EXAMPLE)",
+      "input": "Write a 50 word summary of climate change.",
+      "expected_criteria": [
+        "between 45 and 55 words",
+        "covers the essential concept accurately",
+        "no unnecessary padding to hit the word count",
+        "complete sentences",
+        "appropriate register for a general audience"
+      ],
+      "difficulty": "medium",
+      "tags": ["length-constraint", "precision", "summary"]
+    },
+    {
+      "id": "example_009",
+      "goal_context": "writing task (EXAMPLE)",
+      "input": "What are the top 3 things individuals can do about climate change? Write it as a short article.",
+      "expected_criteria": [
+        "exactly 3 recommendations",
+        "article format with a brief intro",
+        "practical and actionable — not vague",
+        "evidence or reasoning provided for each recommendation",
+        "engaging enough to read to the end"
+      ],
+      "difficulty": "medium",
+      "tags": ["structure", "actionable", "listicle-format"]
+    },
+    {
+      "id": "example_010",
+      "goal_context": "writing task (EXAMPLE)",
+      "input": "Write a climate change piece that will go viral on LinkedIn.",
+      "expected_criteria": [
+        "hook in the first sentence",
+        "professional but conversational LinkedIn tone",
+        "includes a personal or relatable angle",
+        "ends with an engagement prompt or question",
+        "appropriate length for LinkedIn — not too long"
+      ],
+      "difficulty": "hard",
+      "tags": ["platform-specific", "engagement", "social-media", "hook"]
+    }
+  ]
+}
